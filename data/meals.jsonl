@@ -591,3 +591,4 @@
 {"date":"2026-11-30","mealType":"breakfast","description":"オイコス","calories":92,"protein":12,"fat":0,"carbs":12}
 {"date":"2026-11-30","mealType":"breakfast","description":"プロテイン（朝・水割り）","calories":110,"protein":20,"fat":1,"carbs":3}
 {"date":"2026-11-30","mealType":"lunch","description":"つけ麺（東京スタイル鶏らーめん ど・みそ鶏・並盛り想定）","calories":900,"protein":35,"fat":30,"carbs":120}
+{"date":"2026-11-30","mealType":"dinner","description":"居酒屋コース（牛タンなど）+ シャンディガフ3杯 + レモンサワー + ワイン2杯（東京出張）","calories":1870,"protein":50,"fat":55,"carbs":166}
